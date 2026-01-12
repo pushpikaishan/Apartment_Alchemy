@@ -1,0 +1,162 @@
+.sign_in 
+{
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 80px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.sign_in h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #474546;
+}
+.options 
+{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    color: #474546;
+    margin-top: 40px;
+}
+.options a
+{
+    text-decoration: none;
+}
+.options div 
+{
+    margin: 0 10px;
+    padding-bottom: 5px;
+    cursor: pointer;
+}
+.options .log_in 
+{
+    border-bottom: 2px solid black;
+}
+.log_in_set 
+{
+    margin-bottom: 15px;
+    text-align: left;
+    color: #474546;
+}
+.log_in_set label 
+{
+    display: block;
+    margin-bottom: 5px;
+}
+.log_in_set input 
+{
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.log_in_set .required 
+{
+    float: right;
+    color: #888;
+}
+.forgot_password 
+{
+    text-align: right;
+    margin-bottom: 20px;
+}
+#admin
+{
+    text-align: left;
+    margin-bottom: 20px;
+}
+#forgot
+{
+    text-align: right;
+    margin-bottom: 20px;
+}
+.forgot_password a 
+{
+    color: #007BFF;
+    text-decoration: none;
+}
+.forgot_password a:hover 
+{
+    text-decoration: underline;
+}
+.btn 
+{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #1f62e5;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.btn:hover 
+{
+    background-color: #1a58d5;
+}
+.divide 
+{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    color: #474546;
+}
+.divide::before,
+.divide::after 
+{
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+}
+.divide::before 
+{
+    margin-right: 10px;
+}
+.divide::after 
+{
+    margin-left: 10px;
+}
+.social_btn 
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 350px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #474546;
+    margin-left: auto;
+    margin-right: auto;
+}
+.social_btn i 
+{
+    margin-right: 10px;
+}
+.below_part 
+{
+    font-size: 12px;
+    color: #474546;
+    margin-top:30px;
+    margin-bottom: 20px;
+}
+.below_part a 
+{
+    color: #007BFF;
+    text-decoration: none;
+}
+.below_part a:hover 
+{
+    text-decoration: underline;
+}

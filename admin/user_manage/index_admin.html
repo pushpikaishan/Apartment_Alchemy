@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<head>
+    <title>index</title>
+    <!--<link rel="stylesheet" href="admin_profile.css">-->
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image:url("bacground.jpg");
+    
+}
+
+/*sidebar.................*/
+
+.sidebar {
+    background-color:#6883a1; 
+    color: white;
+    height: 100vh;
+    width: 300px;
+    padding: 10px;
+    transition: width 0.3s ease;
+    position: absolute;
+    
+}
+
+a {
+    text-decoration: none;
+    color:white; 
+}
+
+.sidebar h2 {
+    margin:0;
+    color:white; 
+    background-color: #0d0729;
+    padding: 20px;
+    margin-left: -10px;
+    margin-top: -10px;
+    width: 107%;
+    border-radius: 2px;
+    
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin:25px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    padding: 20px;
+    display: block;
+    border-radius: 5px;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.sidebar ul li a:hover {
+    background-color: #091358;
+    box-shadow:0 0 10px rgba(231, 228, 228, 0.1);
+}
+
+.pages{
+    margin-top: 30px;
+}
+
+.icon{
+    width: 100%;
+    margin: 0;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+
+/*this page modyfy*/
+.user_manage{
+    background-color: #0914587e;
+    box-shadow:0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/*insert your pages.......................*/
+/*if you want change your container this setting .....down*/
+
+.container {
+ 
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    padding: 100px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    margin-top: 100px;
+    margin-left: 400px;
+    position:absolute;
+    border-radius: 5px
+}
+
+
+    </style>
+
+</head>
+<body>
+
+    <!--side bar...........-->
+    <div class="sidebar" id="sidebar">
+        <h2 id="menu-header">Admin Panel</h2>
+        <a href="../Admin_dash/Admin_Dashboard.php"><img src="iconback.jpg" class="icon"></a>
+        <ul class="pages">
+            <li><a href="../Admin_dash/Admin_Dashboard.php" class="dashbord">Dash Board</a></li>
+            <li><a href="../admin_profile/admin_profile.php" class="profile">Admin Profile</a></li>
+            <li><a href="../Update_page/update.php" class="updates">Updates</a></li>
+            <li><a href="../ad_manage/viwe_all_ad.php" class="ad_manage">Ad Manage</a></li>
+            <li><a href="#" class="user_manage">User Manage</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>
+

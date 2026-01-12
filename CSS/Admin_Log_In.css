@@ -1,0 +1,78 @@
+.sign_in 
+{
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 80px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.sign_in h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #474546;
+}
+.options 
+{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    color: #474546;
+    margin-top: 40px;
+}
+.options div 
+{
+    margin: 0 10px;
+    padding-bottom: 5px;
+    cursor: pointer;
+}
+.options .log_in 
+{
+    text-align: center;
+    border-bottom: 2px solid black;
+    margin-bottom: 10px;
+}
+.log_in_set 
+{
+    margin-bottom: 20px;
+    text-align: left;
+    color: #474546;
+}
+.log_in_set label 
+{
+    display: block;
+    margin-bottom: 5px;
+}
+.log_in_set input 
+{
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.log_in_set .required 
+{
+    float: right;
+    color: #888;
+}
+.btn 
+{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #1f62e5;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.btn:hover 
+{
+    background-color: #1a58d5;
+}

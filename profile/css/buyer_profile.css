@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+
+.account-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 10px;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+    width: 30%;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    text-align: center;
+}
+
+.profile-picture {
+    margin-bottom: 20px;
+    width: 150px;
+    height: 150px;
+    position:absolute;
+    margin-left: 46px;
+    
+    
+}
+
+.profile-img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid #ddd;
+    position: relative;
+    box-shadow:0 0 10px rgba(6, 6, 6, 1);
+    
+    
+}
+
+
+.menu {
+    margin-top: 200px;
+}
+
+.menu-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.logout-btn{
+    display: block;
+   
+    width: 100%;
+    padding: 10px;
+    margin-top: 160px;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.menu-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.details {
+    width: 70%;
+    padding: 20px;
+
+}
+
+.details h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.call {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #291b1b;
+    border-radius: 4px;
+    font-size: 16px;
+    border-color: rgb(45, 194, 194);
+}
+a:link{
+    text-decoration: none;
+}

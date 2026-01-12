@@ -1,0 +1,397 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+.main-topic{
+    line-height: 30px;
+}
+/*------------1st container------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/* Flexbox layout for 1st container */
+.cont1st {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.main-content {
+    display: flex;
+    width: 100%;
+}
+
+/* Left side: Main Image */
+.main_img {
+    flex: 1;
+    background-color: #fff;
+    padding: 10px;
+    margin-right: 20px; /* Space between image and property box */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    
+}
+
+/* Right side: Property Box and Details */
+.property {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Property Box */
+.property-box {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Property Details (below property box) */
+.tproperty{
+ 
+  margin-bottom: 20px;
+    
+
+}
+.property-details {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    margin-top: 10px;
+    line-height: 1.6;
+    
+}
+
+/* Styling for rows inside the property box */
+.fraw,.sraw {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: flex !important;
+    unicode-bidi: isolate;
+    font-size: 18px;
+}
+.bath{
+    justify-content: center;
+    padding-right: 10px;
+}
+.square-feet
+{
+    justify-content: center;
+    padding-right: 10px;
+}
+
+.price-selection-box {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+select {
+    padding: 5px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.square-feet, .location, .bed, .bath {
+    font-size: 14px;
+    font-weight: bold;
+}
+/*----------------------------------------2nd container-----------------------------*/
+.cont2{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.left-section {
+    width: 50%;
+}
+
+/*------------------------------------------------------------------------------------------*/
+.gallery {
+    display: flex;
+    justify-content: flex-start;  /* Align to the left */
+    gap: 50px;
+    margin-left: 10px;  /* Optional: Adjust this value to control the distance from the left edge */
+}
+
+.image-container {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 5px 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.slider-gallery {
+    display: none; /* Hidden by default */
+    position: relative;
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 10px; /* Align to the left */
+}
+
+.slider-gallery.show {
+    display: block; /* Show when triggered */
+}
+
+.slider-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.slider-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: none; /* Hide all images initially */
+}
+
+.arrow {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.left-arrow {
+    left: 0;
+}
+
+.right-arrow {
+    right: 0;
+}
+
+.arrow:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+
+/*------------------ overview----------------------------------------------------------------------*/
+.property-features {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.property-features h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 15px;
+}
+
+.feature-item {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+    background-color: #fff;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.feature-item .label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.feature-item .value {
+    font-size: 14px;
+    color: #555;
+}
+
+/*---------------------adverticer------------------*/
+.right-section {
+    width: 40%;
+    padding-left: 20px;
+}
+.contact-advertiser {
+    background-color: #fff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    max-width: auto;
+    margin: 0 auto;
+}
+
+.contact-advertiser h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #202330;
+    margin-bottom: 15px;
+}
+
+.advertiser-info {
+    margin-bottom: 20px;
+}
+
+.advertiser-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    display: inline-block;
+}
+
+.advertiser-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #202330;
+    margin-top: 10px;
+}
+
+.availability-section p {
+    font-size: 14px;
+    color: #7c828d;
+    margin-bottom: 10px;
+}
+
+.phone-button {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.phone-button i {
+    margin-right: 5px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.whatsapp-button, .email-button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    flex-grow: 1;
+    margin: 0 5px;
+}
+
+.whatsapp-button {
+    background-color: #25D366;
+    color: white;
+}
+
+.email-button {
+    background-color: #f2f2f2;
+    color: #202330;
+}
+
+.email-button i {
+    margin-right: 5px;
+}
+
+.whatsapp-button i, .email-button i {
+    margin-right: 5px;
+}
+
+/* Optional: Adding font-awesome icons for phone, eye, whatsapp, and envelope */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+ /*------------------container 3------------*/ 
+ .cont3 {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.property_features2 {
+    width: 60%;
+    padding-right: 20px;
+}
+.topic h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+.feature i {
+    margin-right: 10px;
+    font-size: 20px;
+    color: #007BFF;
+}
+.location iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+.right-section {
+    width: 35%;
+}       

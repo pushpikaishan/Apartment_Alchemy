@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+head {
+    text-align: center;
+    margin-bottom: 20px;
+    
+}
+
+head h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+head p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #555;
+}
+
+head input[type="text"] {
+    width: 80%;
+    padding: 10px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.faq-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.faq-categories {
+    display: block;
+    margin-right: 20px;
+    display: block;
+    
+}
+
+.faq-categories h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.faq-categories p {
+    font-size: 14px;
+    color: #777;
+    margin: 10px 0;
+   
+}
+
+.faq-categories select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+.item {
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+ 
+   
+   
+    
+}
+.bro{
+    position: relative;
+    display: flex;
+    
+}
+.faq-questions{
+    position:relative;
+    display:block;
+    margin-right: auto;
+    /*background-color: red;*/
+    width: 400%;
+}
+
+
+.question {
+    width: 100%;
+    padding: 15px;
+    background-color: #f5f5f5;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.faq-question:hover {
+    background-color: #e0e0e0;
+}
+
+.answer {
+    display: none;
+    padding: 15px;
+    background-color: #fafafa;
+    border-top: 1px solid #ddd;
+}
+
+.contact-us {
+    width: 30%;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #4CAF50;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: background-color 0.3s;
+    margin-left: 70%;
+}
+
+.contact-us:hover {
+    background-color: #45a049;
+
+}
+
+
+
+.search-container {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding: 1px;
+    border-radius: 20px; 
+    margin-left: 15%;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    width: 70%;
+    justify-content: center;
+
+    /*background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);*/
+
+}
+
+#search-input {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    
+    
+}
+
+

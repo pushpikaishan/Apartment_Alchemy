@@ -1,0 +1,135 @@
+.sign_up {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 60px);
+    width: 500px;
+    padding: 20px;
+    margin-top: 80px;
+    margin-bottom: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.signup-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 400px;
+    position: relative;
+    color: #474546;
+}
+.signup-form h1 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    margin-top: 40px;
+    text-align: center;
+}
+.signup-form .tabs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: #474546;
+}
+.signup-form .tabs a {
+    text-decoration: none;
+    color: #474546;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+.signup-form .tabs a.active {
+    border-bottom: 2px solid #000;
+}
+.signup-form form {
+    display: flex;
+    flex-direction: column;
+}
+.signup-form form input {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.signup-form form .password-requirements {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 20px;
+}
+.signup-form form button {
+    padding: 10px;
+    background-color: #1f62e5;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 550;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.signup-form form button:hover {
+    background-color: #1a58d5;
+}
+.signup-form .terms {
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+    text-align: center;
+}
+.signup-form .terms a {
+    color: #1f62e5;
+    text-decoration: none;
+}
+.signup-form .terms a:hover {
+    color: #1f62e5;
+    text-decoration: underline;
+}
+.signup-form .social-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+.signup-form .social-login p {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+}
+.signup-form .social-login p::before,
+.signup-form .social-login p::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ccc;
+}
+.signup-form .social-login p::before {
+    margin-right: 10px;
+}
+.signup-form .social-login p::after {
+    margin-left: 10px;
+}
+.signup-form .social-login button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #474546;
+    font-size: 16px;
+}
+.signup-form .social-login button i {
+    margin-right: 10px;
+}
+.signup-form .close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 38px;
+    cursor: pointer;
+}

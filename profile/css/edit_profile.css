@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+
+.account-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 10px;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+    width: 30%;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    text-align: center;
+}
+
+.profile-picture {
+    position: absolute;
+    margin-bottom: 20px;
+    display: block;
+
+    
+   
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    position: absolute;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+
+
+
+.upload-icon{
+
+    position:absolute;
+    width:auto;
+    margin-top: 130px;
+    margin-left:75px;
+    height: 100%;
+    border-radius: 80%;
+    padding:10px;
+   
+    border-radius: 20px;
+    font-size: 12px;
+    color: #007bff;
+    transition: background-color 0.3s;
+    
+   
+}
+
+.pro-icon{
+    width: 100%;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #007bff;
+    border: 1px solid #007bff;
+    cursor: pointer;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+
+
+}
+.pro-icon:hover{
+    background-color: #e0e0e0;
+}
+
+.menu {
+    margin-top: 200px;
+    position: relative;
+}
+
+.logout-btn{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 100px;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+.logout-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.details {
+    width: 70%;
+    padding: 20px;
+}
+
+.details h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+form input {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.submit{
+    width: 30%;
+    margin-left: auto;
+  
+}
+
+.submit:hover {
+    background-color: #e0e0e0;
+}
+
+.qqq {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 60px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.change-pass:hover {
+    background-color: #e0e0e0;
+}
+
+.qqq:hover{
+    background-color: #e0e0e0;
+}
+
+.delete:hover{
+    background-color: rgba(252, 47, 47, 0.671);
+}
+a:link{
+    text-decoration: none;
+}
+
+

@@ -1,0 +1,366 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+/* Main section with gray background */
+.main {
+    background-color: #0c99a3;
+    padding: 80px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.main h1 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.main b {
+    font-size: 24px;
+    color: #f0f0f0;
+}
+
+.main txt
+{
+    font-size: 20px;
+    color: #f0f0f0;
+    text-decoration: underline;
+}
+
+.container1 {
+    display:flex ;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: -40px; /* Pull up boxes into gray area */
+    position: relative;
+    z-index: 2;
+}
+
+.contact-box {
+    background-color: #fff;
+    border: 2px ;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+.contact-box h2 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    color: #050505;
+    margin-bottom: 8px;
+}
+
+.contact-info {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+}
+
+@media (max-width: 768px) {
+    .container1 {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 0; /* Reset margin for mobile */
+    }
+
+    .contact-box {
+        width: 100%;
+    }
+}
+
+/*----------------------Image------------------------------------ */
+
+.container2 {
+    display: flex;
+    flex: 1;
+    font-stretch: expanded;
+    justify-content: space-between;
+    gap:350px;
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: center;
+    
+    
+}
+
+.image-section {
+    flex: 1; /* Allow the image section to grow */
+    display: flex;
+    justify-content: center;
+   margin-left: auto;
+    border-radius: 8px; /* Optional: rounded corners for the image section */
+    padding: 20px; /* Add padding for aesthetics */
+}
+
+.image-section img {
+    max-width: 300%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.info-section {
+    width: 300px;
+    height: auto;
+    border: 1px solid #000000; 
+    padding: 50px;
+    border: 30px solid #0c99a3; /* Border around the info */
+    border-radius: 10px; /* Rounded corners for the border */
+    background-color: #ffffff; /* Ensure a clean background for the info */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Box shadow to create a floating effect */
+}
+
+.info-section h2 {
+    margin: 0 0 10px 0;
+}
+
+.info-section p {
+    margin: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+    .container2 {
+        flex-direction: column; /* Stack the image and info */
+    }
+
+    .image-section {
+        margin-bottom: 20px; /* Space between image and info section */
+    }
+
+    .info-section {
+        margin-top: 0; /* No margin needed on top for stacked layout */
+    }
+}
+
+/*--------------------------------Contact details-----------------------------------------*/
+.container3 {
+    display: flex;
+    flex: 1;
+    font-stretch: expanded;
+    justify-content: space-between;
+    gap:150px;
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: center;
+    
+}
+
+.text-section {
+    width: 500px;
+    height: auto;
+    border: 1px solid #000000; 
+    padding: 50px;
+    border: 30px solid #0c99a3; /* Border around the info */
+    border-radius: 10px; /* Rounded corners for the border */
+    background-color: #ffffff; /* Ensure a clean background for the info */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Box shadow to create a floating effect */
+}
+
+.text-section h2 {
+    margin-bottom: 10px;
+}
+
+.text-section p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.map-section img {
+    width: 100%;
+    height: auto;
+    border: px solid #ccc;
+    width: 45%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .container3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .text-section, .map-section img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+
+/*-------------------------------Enqueiry---------------------------*/
+section.form-container {
+    background-color: #0c99a3; 
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    border-radius: 8px; 
+}
+
+.enquire {
+    background-color: #86c0c0;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    width: auto;
+    max-width: 800px;
+
+}
+
+.enquire h1 {
+    text-align: center;
+    color: #000000; /* Dark color for title */
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Space between the two inputs */
+    margin-bottom: 20px;
+}
+
+.input-group input, 
+.input-group select {
+    width: 100%; /* Make each input take 100% width inside the group */
+    padding: 10px;
+    border: 1px solid #8e8e8e;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; /* Include padding and border in width/height */
+}
+
+/* Adjust the width for inputs within the group */
+.input-group input {
+    flex: 1;
+}
+
+.sub_select select {
+    flex: 10;
+    background-color: #ffffff;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid #8e8e8e;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #8e8e8e;
+    border-radius: 5px;
+    font-size: 16px;
+    resize: none; /* Disable resizing */
+    height: 150px;
+    box-sizing: border-box;
+}
+
+/* Focus styles for input, select, and textarea */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #0c0c0c; /* Green border when focused */
+    box-shadow: 0 0 5px rgba(4, 5, 4, 0.5); /* Green glow when focused */
+}
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Space between buttons */
+    margin-top: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+    background-color: #b0b0b0; /* Green background */
+    color: rgb(0, 0, 0);
+}
+
+.submit-btn:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.cancel-btn {
+    background-color: #ffffff; /* Red background */
+    color: rgb(0, 0, 0);
+}
+
+.cancel-btn:hover {
+    background-color: #cb8888; /* Darker red on hover */
+}
+/*------------------------Flow us------------------------------*/
+.flow-us {
+    background-color: #f7f7f7;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .social-media-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .social-media-list li {
+    margin-right: 20px;
+  }
+  
+  .social-media-list a {
+    color: #337ab7;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+  }
+  
+  .social-media-list a:hover {
+    color: #23527c;
+  }
+  
+  .fab {
+    font-size: 24px;
+    margin-right: 10px;
+  }
+  
+  .social-media-list span {
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  /* Media query for small screens */
+  @media only screen and (max-width: 480px) {
+    .social-media-list {
+      flex-direction: column; /* changed from row to column */
+    }
+    .social-media-list li {
+      margin-right: 0; /* removed margin-right */
+      margin-bottom: 20px; /* added margin-bottom */
+    }
+  }

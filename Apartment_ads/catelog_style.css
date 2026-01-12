@@ -1,0 +1,175 @@
+
+   body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+        }
+        .header nav {
+            display: flex;
+            align-items: center;
+        }
+        .header nav a {
+            margin: 0 5px;
+            text-decoration: none;
+            color: #000;
+            padding: 8px 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .header nav a:hover {
+            background-color: #f0f0f0;
+        }
+        .header .post-ad {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+        .breadcrumb {
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        .breadcrumb a {
+            text-decoration: none;
+            color: #000;
+        }
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .search-bar input {
+            width: 60%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .filter-section {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .filter-section h2 {
+            font-size: 18px;
+            color: #666;
+        }
+        .filter-section .filters {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px 0;
+        }
+        .filter-section .filters select,
+        .filter-section .filters button {
+            margin: 0 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .filter-section .filters button {
+            background-color: #333;
+            color: #fff;
+        }
+        .apartment-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .apartment-item {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+        .apartment-item img {
+            width: 150px;
+            height: 150px;
+            border-radius: 5px;
+            margin-right: 20px;
+        }
+        .apartment-item .details {
+            flex-grow: 1;
+            position: relative;
+        }
+        .apartment-item .description {
+            position: relative;
+        }
+        .apartment-item .description textarea {
+            width: 90%;
+            height: 60px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 10px;
+            resize: none;
+        }
+        .apartment-item .rating {
+            position: absolute;
+            top: -25px;
+            right: 0;
+            display: flex;
+            align-items: center;
+        }
+        .apartment-item .rating span {
+            margin-right: 10px;
+        }
+        .apartment-item .rating i {
+            color: #f0ad4e;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .pagination a {
+            margin: 0 3px;
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #000;
+            font-size: 14px;
+        }
+        .pagination a:hover {
+            background-color: #f0f0f0;
+        }
+        .support {
+            text-align: right;
+            margin: 20px 0;
+        }
+        .support a {
+            text-decoration: none;
+            color: #000;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            justify-content: center;
+        }
+        .support i {
+            margin-top: 5px;
+            font-size: 30px;
+            text-align: center;
+            width: 100%;
+            transform: translateX(50%);
+        }
+
+    

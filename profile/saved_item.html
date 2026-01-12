@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<head>
+    <title>Saved Items</title>
+    <link rel="stylesheet" href="css/saved_item.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+</head>
+<body>
+    <div class="saved-items-container">
+        <div class="close-btn" style="text-align: right; font-size: 30px;">
+            <a href="../profile/user_profile.php"><i class="fas fa-times"></i></a>
+        </div>
+        <h1>Saved Items</h1>
+
+        <div class="saved-items-list">
+            <!-- Saved Item Template -->
+            <div class="saved-item">
+                <img src="photos/epartment.jpg" alt="Property Image" class="item-image">
+                <div class="item-details">
+                    <h3 class="item-title">Property Name</h3>
+                    <p class="item-description">Short description of the property or item.</p>
+                    <button class="remove-btn">Remove</button>
+                </div>
+            </div>
+            
+            <!-- More saved items can be added here -->
+        </div>
+    </div>
+    <script src="js/saved_item.js"></script>
+</body>
+</html>
